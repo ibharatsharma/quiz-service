@@ -8,7 +8,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Maths Adventure</title>
-    <link rel="stylesheet" href="/webjars/bootstrap/5.3.9/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/webjars/bootstrap/5.3.9/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
