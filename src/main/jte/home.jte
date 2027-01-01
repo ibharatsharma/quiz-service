@@ -15,7 +15,6 @@ content = @`
     </a>
 
     <ul>
-
         @for(Grade grade : grades)
             <li>${grade.name()}</li>
         @endfor
