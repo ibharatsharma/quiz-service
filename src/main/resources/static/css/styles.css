@@ -1,0 +1,669 @@
+/* ============================================
+   KIDS QUIZ THEME
+   Bootstrap 5.3 Component Overrides
+   ============================================ */
+
+/* ---------- Theme Variables ---------- */
+
+:root {
+    --kids-purple: #6C63FF;
+    --kids-pink: #F15BB5;
+    --kids-yellow: #FFD166;
+    --kids-green: #06D6A0;
+    --kids-blue: #4CC9F0;
+    --kids-cream: #FFFDF5;
+    --kids-dark: #34324A;
+
+    --bs-primary: #6C63FF;
+    --bs-secondary: #9B5DE5;
+    --bs-success: #078765;
+    --bs-info: #087E9E;
+    --bs-warning: #FFD166;
+    --bs-danger: #C73569;
+
+    --bs-body-bg: #FFFDF5;
+    --bs-body-color: #34324A;
+    --bs-border-radius: 0.75rem;
+    --bs-border-radius-lg: 1rem;
+}
+
+/* ---------- Body & Typography ---------- */
+
+body {
+    background-color: var(--kids-cream);
+    color: var(--kids-dark);
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--kids-purple);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+a {
+    color: var(--kids-purple);
+}
+
+a:hover {
+    color: #5147D8;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+    --bs-btn-border-radius: 50px;
+
+    font-weight: 700;
+    padding: 0.65rem 1.5rem;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn-primary {
+    --bs-btn-bg: #6C63FF;
+    --bs-btn-border-color: #6C63FF;
+    --bs-btn-color: #FFFFFF;
+
+    --bs-btn-hover-bg: #5147D8;
+    --bs-btn-hover-border-color: #5147D8;
+    --bs-btn-hover-color: #FFFFFF;
+
+    --bs-btn-active-bg: #4035BD;
+    --bs-btn-active-border-color: #4035BD;
+
+    box-shadow: 0 4px 0 #4035BD;
+}
+
+.btn-secondary {
+    --bs-btn-bg: #9B5DE5;
+    --bs-btn-border-color: #9B5DE5;
+    --bs-btn-color: #FFFFFF;
+
+    --bs-btn-hover-bg: #7941BC;
+    --bs-btn-hover-border-color: #7941BC;
+    --bs-btn-hover-color: #FFFFFF;
+
+    box-shadow: 0 4px 0 #6835A3;
+}
+
+.btn-success {
+    --bs-btn-bg: #078765;
+    --bs-btn-border-color: #078765;
+    --bs-btn-color: #FFFFFF;
+
+    --bs-btn-hover-bg: #056B50;
+    --bs-btn-hover-border-color: #056B50;
+    --bs-btn-hover-color: #FFFFFF;
+
+    box-shadow: 0 4px 0 #04523E;
+}
+
+.btn-warning {
+    --bs-btn-bg: #FFD166;
+    --bs-btn-border-color: #FFD166;
+    --bs-btn-color: #34324A;
+
+    --bs-btn-hover-bg: #F5BF45;
+    --bs-btn-hover-border-color: #F5BF45;
+    --bs-btn-hover-color: #34324A;
+
+    box-shadow: 0 4px 0 #D49A27;
+}
+
+.btn-danger {
+    --bs-btn-bg: #C73569;
+    --bs-btn-border-color: #C73569;
+    --bs-btn-color: #FFFFFF;
+
+    --bs-btn-hover-bg: #A82554;
+    --bs-btn-hover-border-color: #A82554;
+    --bs-btn-hover-color: #FFFFFF;
+
+    box-shadow: 0 4px 0 #8E1F46;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #5147D8;
+    --bs-btn-border-color: #6C63FF;
+    --bs-btn-hover-bg: #6C63FF;
+    --bs-btn-hover-border-color: #6C63FF;
+    --bs-btn-hover-color: #FFFFFF;
+}
+
+/* ---------- Cards ---------- */
+
+.card {
+    border: 2px solid #E9E4FF;
+    border-radius: 20px;
+    background: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(108, 99, 255, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(108, 99, 255, 0.15);
+}
+
+.card-header {
+    background: #F3F0FF;
+    color: var(--kids-purple);
+    font-weight: 800;
+    border-bottom: 2px solid #E9E4FF;
+    padding: 1rem 1.25rem;
+}
+
+.card-title {
+    color: var(--kids-purple);
+    font-weight: 800;
+}
+
+.card-footer {
+    background: #FAF8FF;
+    border-top: 1px solid #E9E4FF;
+}
+
+/* ---------- Forms ---------- */
+
+.form-label {
+    font-weight: 700;
+    color: var(--kids-dark);
+}
+
+.form-control,
+.form-select {
+    border: 2px solid #DDD7FF;
+    border-radius: 12px;
+    padding: 0.7rem 1rem;
+    background-color: #FFFFFF;
+    color: var(--kids-dark);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--kids-purple);
+    box-shadow: 0 0 0 0.25rem rgba(108, 99, 255, 0.18);
+}
+
+.form-control::placeholder {
+    color: #77758A;
+}
+
+.form-check-input {
+    border: 2px solid #9B90DD;
+    width: 1.2em;
+    height: 1.2em;
+}
+
+.form-check-input:checked {
+    background-color: var(--kids-purple);
+    border-color: var(--kids-purple);
+}
+
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.25rem rgba(108, 99, 255, 0.2);
+}
+
+.form-text {
+    color: #646176;
+}
+
+/* ---------- Tables ---------- */
+
+.table {
+    --bs-table-bg: #FFFFFF;
+    --bs-table-color: #34324A;
+    --bs-table-border-color: #E9E4FF;
+
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: #6C63FF;
+    color: #FFFFFF;
+    font-weight: 700;
+    padding: 1rem;
+    border-bottom: none;
+}
+
+.table tbody td {
+    padding: 0.85rem 1rem;
+    vertical-align: middle;
+}
+
+.table-striped {
+    --bs-table-striped-bg: #F5F2FF;
+    --bs-table-striped-color: #34324A;
+}
+
+.table-hover {
+    --bs-table-hover-bg: #EDE8FF;
+    --bs-table-hover-color: #34324A;
+}
+
+/* ---------- Alerts ---------- */
+
+.alert {
+    border: none;
+    border-left: 5px solid;
+    border-radius: 14px;
+    padding: 1rem 1.25rem;
+    font-weight: 600;
+}
+
+.alert-primary {
+    background-color: #EDEAFF;
+    color: #4035A0;
+    border-left-color: #6C63FF;
+}
+
+.alert-success {
+    background-color: #DDF8ED;
+    color: #075D45;
+    border-left-color: #078765;
+}
+
+.alert-warning {
+    background-color: #FFF3D1;
+    color: #795100;
+    border-left-color: #E6A522;
+}
+
+.alert-danger {
+    background-color: #FFE5ED;
+    color: #932044;
+    border-left-color: #C73569;
+}
+
+.alert-info {
+    background-color: #E1F5FC;
+    color: #075C77;
+    border-left-color: #087E9E;
+}
+
+/* ---------- Badges ---------- */
+
+.badge {
+    border-radius: 50px;
+    padding: 0.5em 0.85em;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.badge.bg-primary {
+    background-color: #6C63FF !important;
+}
+
+.badge.bg-success {
+    background-color: #078765 !important;
+}
+
+.badge.bg-warning {
+    background-color: #FFD166 !important;
+    color: #34324A !important;
+}
+
+.badge.bg-danger {
+    background-color: #C73569 !important;
+}
+
+/* ---------- List Groups ---------- */
+
+.list-group {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.list-group-item {
+    border-color: #E9E4FF;
+    padding: 0.9rem 1.25rem;
+}
+
+.list-group-item-action:hover {
+    background-color: #F3F0FF;
+    color: #5147D8;
+}
+
+.list-group-item.active {
+    background-color: #6C63FF;
+    border-color: #6C63FF;
+    color: #FFFFFF;
+}
+
+/* ---------- Pagination ---------- */
+
+.pagination {
+    gap: 6px;
+}
+
+.page-link {
+    color: #5147D8;
+    background: #FFFFFF;
+    border: 2px solid #E9E4FF;
+    border-radius: 12px !important;
+    font-weight: 700;
+    padding: 0.55rem 0.9rem;
+}
+
+.page-link:hover {
+    background: #EDEAFF;
+    border-color: #6C63FF;
+    color: #4035BD;
+}
+
+.page-item.active .page-link {
+    background: #6C63FF;
+    border-color: #6C63FF;
+    color: #FFFFFF;
+}
+
+/* ---------- Modals ---------- */
+
+.modal-content {
+    border: 2px solid #E9E4FF;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(52, 50, 74, 0.15);
+}
+
+.modal-header {
+    background: #F3F0FF;
+    border-bottom: 2px solid #E9E4FF;
+    border-radius: 20px 20px 0 0;
+}
+
+.modal-title {
+    color: #5147D8;
+    font-weight: 800;
+}
+
+.modal-footer {
+    border-top: 1px solid #E9E4FF;
+}
+
+/* ---------- Dropdowns ---------- */
+
+.dropdown-menu {
+    border: 2px solid #E9E4FF;
+    border-radius: 14px;
+    padding: 0.5rem;
+    box-shadow: 0 8px 24px rgba(108, 99, 255, 0.12);
+}
+
+.dropdown-item {
+    border-radius: 8px;
+    padding: 0.65rem 1rem;
+    font-weight: 600;
+}
+
+.dropdown-item:hover {
+    background: #F3F0FF;
+    color: #5147D8;
+}
+
+.dropdown-item.active {
+    background: #6C63FF;
+    color: #FFFFFF;
+}
+
+/* ---------- Accordion ---------- */
+
+.accordion-item {
+    border: 2px solid #E9E4FF;
+    overflow: hidden;
+}
+
+.accordion-button {
+    color: #34324A;
+    font-weight: 700;
+    background: #FFFFFF;
+}
+
+.accordion-button:not(.collapsed) {
+    background: #F3F0FF;
+    color: #5147D8;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(108, 99, 255, 0.18);
+}
+
+/* ---------- Progress Bars ---------- */
+
+.progress {
+    height: 18px;
+    background: #E9E4FF;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #6C63FF, #F15BB5);
+    border-radius: 50px;
+    font-weight: 700;
+}
+
+/* ---------- Navigation Tabs ---------- */
+
+.nav-tabs {
+    border-bottom: 2px solid #E9E4FF;
+    gap: 8px;
+}
+
+.nav-tabs .nav-link {
+    border-radius: 12px 12px 0 0;
+    font-weight: 700;
+    color: #5147D8;
+}
+
+.nav-tabs .nav-link.active {
+    background: #F3F0FF;
+    color: #4035BD;
+    border-color: #E9E4FF #E9E4FF #F3F0FF;
+}
+
+/* ---------- Breadcrumbs ---------- */
+
+.breadcrumb {
+    background: #F3F0FF;
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+}
+
+.breadcrumb-item a {
+    color: #5147D8;
+    font-weight: 600;
+}
+
+.breadcrumb-item.active {
+    color: #646176;
+}
+
+/* ---------- Spinners ---------- */
+
+.spinner-border,
+.spinner-grow {
+    color: #6C63FF;
+}
+
+/* ---------- Tooltips ---------- */
+
+.tooltip {
+    --bs-tooltip-bg: #5147D8;
+    --bs-tooltip-color: #FFFFFF;
+    --bs-tooltip-border-radius: 10px;
+}
+
+/* ---------- Toasts ---------- */
+
+.toast {
+    border: 2px solid #E9E4FF;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(108, 99, 255, 0.12);
+}
+
+.toast-header {
+    background: #F3F0FF;
+    color: #5147D8;
+    font-weight: 700;
+}
+
+/* ---------- Accessibility ---------- */
+
+.btn:focus-visible,
+.page-link:focus-visible,
+.dropdown-item:focus-visible,
+.list-group-item-action:focus-visible {
+    outline: 3px solid #6C63FF;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn,
+    .card {
+        transition: none;
+    }
+
+    .btn:hover,
+    .card:hover {
+        transform: none;
+    }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .card {
+        border-radius: 16px;
+    }
+
+    .btn {
+        padding: 0.6rem 1.1rem;
+    }
+
+    .table tbody td,
+    .table thead th {
+        padding: 0.65rem;
+    }
+}
+
+/* ===================================
+   Kids Quiz - Bootstrap Navbar Override
+   =================================== */
+
+.navbar {
+    background: linear-gradient(
+            110deg,
+            #6C63FF 0%,
+            #9B5DE5 50%,
+            #F15BB5 100%
+    ) !important;
+
+    padding: 16px 0;
+    border-bottom: 4px solid #FFD166;
+    box-shadow: 0 4px 15px rgba(108, 99, 255, 0.2);
+}
+
+/* Brand */
+
+.navbar .navbar-brand {
+    color: #FFFFFF !important;
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.navbar .navbar-brand:hover {
+    color: #FFE66D !important;
+}
+
+/* Navigation links */
+
+.navbar .nav-link {
+    color: #FFFFFF !important;
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 10px 18px !important;
+    margin: 0 4px;
+    border-radius: 25px;
+    transition: all 0.2s ease;
+}
+
+/* Hover */
+
+.navbar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #FFE66D !important;
+    transform: translateY(-2px);
+}
+
+/* Active link */
+
+.navbar .nav-link.active,
+.navbar .nav-link[aria-current="page"] {
+    background-color: #FFD166;
+    color: #333333 !important;
+}
+
+/* Navbar toggler */
+
+.navbar .navbar-toggler {
+    border: 2px solid #FFFFFF;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* Mobile */
+
+@media (max-width: 991px) {
+    .navbar .navbar-nav {
+        padding: 15px 0;
+    }
+
+    .navbar .nav-link {
+        margin: 5px 0;
+        text-align: center;
+    }
+}
+
+/* Accessibility */
+
+.navbar .nav-link:focus-visible,
+.navbar .navbar-brand:focus-visible,
+.navbar .navbar-toggler:focus-visible {
+    outline: 3px solid #FFE66D;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar .nav-link {
+        transition: none;
+    }
+
+    .navbar .nav-link:hover {
+        transform: none;
+    }
+}
